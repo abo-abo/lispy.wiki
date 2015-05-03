@@ -27,3 +27,11 @@ What you see here:
 executed.
 
 To dismiss the overlay, just press <kbd>xv</kbd> again.
+
+See another example for <kbd>M-m</kbd> marking a symbol in a string:
+
+![lispy-mark-symbol-test.png](images/lispy-mark-symbol-test.png)
+
+
+
+
