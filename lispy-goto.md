@@ -120,6 +120,9 @@ Note that `helm` matches 14 candidates, instead of `ivy`'s 10, since it matches 
 ## `lispy-tag-arity`
 
 You can extend this list to get more precise tag descriptions for a particular tag type.
+For instance, the popular `use-package`:
+
+![lispy-goto-use-package.png](images/lispy-goto-use-package.png)
 
 ## `lispy-command-name-face`
 
